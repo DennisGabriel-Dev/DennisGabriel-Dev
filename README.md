@@ -1,18 +1,18 @@
-```
-# Hi there, I'm Dennis <3
-==================
-Connect With Me
+<pre>
+<b>dennis@github</b>:~$ whoami
+  Dennis Gabriel. Dev backend, guitarrist and writter on free time.
+  
 
-» LinkedIn      → https://www.linkedin.com/in/dennisgabriel-dev
-» Email         → dennisgabr745@gmail.com
+<b>dennis@github</b>:~$ cat contact.txt
+  linkedin  → <a href="https://www.linkedin.com/in/dennisgabriel-dev">/in/dennisgabriel-dev</a>
+  email     → <a href="mailto:dennisgabr745@gmail.com">dennisgabr745@gmail.com</a>
+  substack  → <a href="https://dennispowermam0.substack.com">SEU-USUARIO.substack.com</a>
 
---------------
-Skills & Tools
+<b>dennis@github</b>:~$ ls ~/stack
+  backend/    ruby  rails  c#  .net  python  java  spring  express
+  frontend/   react  typescript  hotwire  html  css
+  data/       postgresql  mysql  mongodb  dynamodb  redis
+  infra/      k8s  docker  git  linux
 
-» Backend:      Ruby, Ruby on Rails, C#, .NET, Python, Chalice, Java, Spring Boot, Express.js
-» Frontend:     React, JavaScript, TypeScript, Hotwire, HTML5, CSS3
-» Databases:    MySQL, PostgreSQL, MongoDB, DynamoDB, Redis
-» DevOps:       K8s, Docker, Git, Linux
-
------------------
-```
+<b>dennis@github</b>:~$ <span>█</span>
+</pre>
