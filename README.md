@@ -6,7 +6,7 @@
 <b>dennis@github</b>:~$ cat contact.txt
   linkedin  → <a href="https://www.linkedin.com/in/dennisgabriel-dev">/in/dennisgabriel-dev</a>
   email     → <a href="mailto:dennisgabr745@gmail.com">dennisgabr745@gmail.com</a>
-  substack  → <a href="https://dennispowermam0.substack.com">SEU-USUARIO.substack.com</a>
+  substack  → <a href="https://dennispowermam0.substack.com">dennispowermam0.substack.com</a>
 
 <b>dennis@github</b>:~$ ls ~/stack
   backend/    ruby  rails  c#  .net  python  java  spring  express
