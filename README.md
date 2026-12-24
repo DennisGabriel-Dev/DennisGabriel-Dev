@@ -12,7 +12,7 @@ Skills & Tools
 » Backend:      Ruby, Ruby on Rails, C#, .NET, Python, Chalice, Java, Spring Boot, Express.js
 » Frontend:     React, JavaScript, TypeScript, Hotwire, HTML5, CSS3
 » Databases:    MySQL, PostgreSQL, MongoDB, DynamoDB, Redis
-» DevOps:       K8s, Docker, Git, Linux
+» DevOps:       Terraform, K8s, Docker, Git, Linux
 
 -----------------
 ```
